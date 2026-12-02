@@ -12,10 +12,10 @@
 3. Собрать решение (Ctrl+Shift+B) и запустить (F5).
 
 ### Через командную строку (g++ / MinGW)
-'''
+```bash
 g++ -std=c++17 main.cpp -o Physics.exe -lSDL2 && ./Physics.exe
 (g++ -std=c++17 main.cpp -o Physics.exe -IC:/SDL2/include -LC:/SDL2/lib -lSDL2 && ./Physics.exe)
-'''
+```
 
 ## Управление:
 - 1 - Discrete mode (60 Гц)
