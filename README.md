@@ -1,0 +1,1 @@
+# physics_lab_3_Durova_AV_502671
