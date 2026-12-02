@@ -6,12 +6,12 @@
 
 ## Сборка и запуск
 
-### Через Visual Studio (Windows)
-1. Открыть проект в Visual Studio (конфигурация x64).
+### Через Visual Studio
+1. Открыть проект в Visual Studio (x64).
 2. Подключить библиотеку SDL2 (пути к include и lib/x64, в компоновщике указать SDL2.lib; положить SDL2.dll рядом с исполняемым файлом).
 3. Собрать решение (Ctrl+Shift+B) и запустить (F5).
 
-### Через командную строку (g++ / MinGW)
+### Через командную строку
 ```bash
 g++ -std=c++17 main.cpp -o Physics.exe -lSDL2 && ./Physics.exe
 (g++ -std=c++17 main.cpp -o Physics.exe -IC:/SDL2/include -LC:/SDL2/lib -lSDL2 && ./Physics.exe)
